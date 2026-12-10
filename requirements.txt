@@ -1,0 +1,4 @@
+ortools>=9.10
+numpy
+matplotlib
+pytest
